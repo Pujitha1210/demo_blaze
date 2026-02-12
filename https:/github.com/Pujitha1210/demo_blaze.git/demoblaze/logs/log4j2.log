@@ -1,0 +1,15 @@
+[INFO ] 2026-02-11 15:58:31.211 [main] HomePage - HomePage initialized
+[INFO ] 2026-02-11 15:58:31.213 [main] HomePage - Opening Automation Test Store application
+[INFO ] 2026-02-11 15:58:32.463 [main] HomePage - Clicking Login link
+[INFO ] 2026-02-11 15:58:32.615 [main] HomePage - Entering username
+[INFO ] 2026-02-11 15:58:35.738 [main] HomePage - Entering password
+[INFO ] 2026-02-11 15:58:36.362 [main] HomePage - Submitting login form
+[INFO ] 2026-02-11 15:58:38.420 [main] ProductPage - ProductPage initialized
+[INFO ] 2026-02-11 15:58:38.420 [main] ProductPage - Hovering on Category menu
+[INFO ] 2026-02-11 15:58:39.556 [main] ProductPage - Opening Phones category
+[INFO ] 2026-02-11 15:58:39.614 [main] ProductPage - Scrolling to first phone
+[INFO ] 2026-02-11 15:58:44.345 [main] CartPage - CartPage initialized
+[INFO ] 2026-02-11 15:58:50.178 [main] CheckoutPage - CheckoutPage initialized
+[INFO ] 2026-02-11 15:59:09.514 [main] LogoutPage - LogoutPage initialized
+[INFO ] 2026-02-11 15:59:09.516 [main] LogoutPage - Clicking Logout option
+[INFO ] 2026-02-11 15:59:09.629 [main] LogoutPage - User successfully logged out
